@@ -117,4 +117,6 @@ textbox {
 }
  
 
-@theme "/home/lanit/.local/share/rofi/themes/launchpad.rasi"
+//@theme "/home/lanit/.local/share/rofi/themes/launchpad.rasi"
+
+@theme "/usr/share/rofi/themes/gruvbox-dark.rasi"

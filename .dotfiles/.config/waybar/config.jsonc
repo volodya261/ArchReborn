@@ -1,7 +1,5 @@
   {
-  //  "output": "eDP-1",
-    "position": "bottom",
-    "width": 1900,
+    "position": "top",
     //"height": 20,
     "modules-center": [
       "hyprland/workspaces"
@@ -135,8 +133,8 @@
       "format-icons": {
         "car": "",
         "default": [
-          "",
-          ""
+          "  ",
+          "  "
         ],
         "handsfree": "",
         "headphones": "",
